@@ -1,0 +1,15 @@
+name: InfernoGauntlets
+version: ${version}
+main: com.modforge.inferno.InfernoGauntletsPlugin
+api-version: "1.21"
+author: ModForge
+description: Craftable fire gauntlets with flame punch waves and molten uppercut effects.
+commands:
+  infernogauntlets:
+    description: Gives the player Inferno Gauntlets.
+    usage: /infernogauntlets
+    permission: infernogauntlets.give
+permissions:
+  infernogauntlets.give:
+    description: Allows giving Inferno Gauntlets.
+    default: op
